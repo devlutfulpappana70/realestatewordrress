@@ -1,0 +1,1 @@
+<?php echo finderland_esc($property->get_price_html());?>

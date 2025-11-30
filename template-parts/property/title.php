@@ -1,0 +1,1 @@
+<h1 class="ps-project__name"><?php echo esc_html($title);?></h1>

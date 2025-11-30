@@ -1,0 +1,1 @@
+<p class="ps-project__address"><?php echo esc_html($address);?></p>
